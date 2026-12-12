@@ -1,0 +1,14 @@
+{
+  "identity": {
+    "projectName": null,
+    "publisherUniqueName": null,
+    "publisherPrefix": null,
+    "coreSolution": null
+  },
+  "connections": {
+    "dataverse": { "devUrl": null, "tenantId": null },
+    "repository": { "provider": null, "url": null, "tenantId": null },
+    "workTracking": { "provider": null, "url": null, "project": null }
+  },
+  "docs": { "language": null }
+}

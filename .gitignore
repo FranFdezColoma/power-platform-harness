@@ -1,9 +1,15 @@
-# This repository only. templates/.gitignore is template content shipped into every
-# scaffolded project: it is tracked, never ignored, and nothing here applies to it.
-.claude/settings.local.json
+# Secrets and local configuration
+.env
+.env.*
+*.local.json
+CLAUDE.local.md
+
+# Tool caches
 .build-cache/
 
-# Build output Visual Studio or npm may leave inside templates/; scaffold.ps1 never copies it.
-templates/**/bin/
-templates/**/obj/
-templates/**/node_modules/
+# Build output
+bin/
+obj/
+node_modules/
+coverage/
+*.zip
